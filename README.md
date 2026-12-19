@@ -1,7 +1,7 @@
 # Shamiul Shakib
 
 **Full-Stack Software Engineer** · Nearly 3 Years of Production Experience  
-`TypeScript` · `Python` · `Next.js` · `NestJS` · `FastAPI` · `PostgreSQL` · `Redis`
+`TypeScript` · `Python` · `Django` · `React.js` · `NestJS` · `FastAPI` · `PostgreSQL` · `Redis`
 
 <sub>Dhaka, Bangladesh (UTC+6) &nbsp;·&nbsp; <a href="https://shamiulshakib.me/"><b>Portfolio</b></a> &nbsp;·&nbsp; <a href="https://pypi.org/project/nestapi-framework/"><b>PyPI</b></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/sheikh-shamiul-834878206/"><b>LinkedIn</b></a> &nbsp;·&nbsp; <a href="https://drive.google.com/file/d/16rhrTsx7aD3B_GllBm7evYdN1gjmeQP2/view"><b>Resume</b></a> &nbsp;·&nbsp; <a href="mailto:dev.shakib@outlook.com"><b>dev.shakib@outlook.com</b></a></sub>
 
